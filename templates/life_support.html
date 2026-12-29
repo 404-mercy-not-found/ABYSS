@@ -1,0 +1,133 @@
+﻿<section id="life-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>OXYGEN CONCENTRATION</h3>
+            <h2 id="life-oxygen">20.90%</h2>
+        </div>
+
+        <div class="panel">
+            <h3>CARBON DIOXIDE</h3>
+            <h2 id="life-co2">0.040%</h2>
+        </div>
+
+        <div class="panel">
+            <h3>CABIN TEMPERATURE</h3>
+            <h2 id="life-temperature">22.00 C</h2>
+        </div>
+
+        <div class="panel">
+            <h3>RELATIVE HUMIDITY</h3>
+            <h2 id="life-humidity">50.00%</h2>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>ENVIRONMENTAL CIRCULATION</h3>
+
+            <canvas id="life-display"
+                    width="1000"
+                    height="350"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>ATMOSPHERIC MANAGEMENT</h3>
+
+            <div class="reading">
+                Air purification
+                <span id="life-purification">ACTIVE</span>
+            </div>
+
+            <div class="reading">
+                System condition
+                <span id="life-condition">NORMAL</span>
+            </div>
+
+            <div class="reading">
+                Power availability
+                <span id="life-power">AVAILABLE</span>
+            </div>
+
+            <h3>ACTIVE ALARMS</h3>
+
+            <div id="life-alarms">
+                No active alarms
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="lower-grid">
+
+        <div class="panel">
+
+            <h3>ENVIRONMENTAL READINGS</h3>
+
+            <div class="reading">
+                Oxygen
+                <span id="life-o2-reading">20.90%</span>
+            </div>
+
+            <div class="reading">
+                Carbon dioxide
+                <span id="life-co2-reading">0.040%</span>
+            </div>
+
+            <div class="reading">
+                Temperature
+                <span id="life-temp-reading">22.00 C</span>
+            </div>
+
+            <div class="reading">
+                Humidity
+                <span id="life-humidity-reading">50.00%</span>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>ENVIRONMENTAL HISTORY</h3>
+
+            <canvas id="life-chart"
+                    width="1000"
+                    height="200"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>MONITORING STATUS</h3>
+
+            <div class="reading">
+                Monitoring
+                <span>ENABLED</span>
+            </div>
+
+            <div class="reading">
+                Power source
+                <span>MAIN BATTERY</span>
+            </div>
+
+            <div class="reading">
+                Operating mode
+                <span>SIMULATION</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

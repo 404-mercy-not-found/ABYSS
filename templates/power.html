@@ -1,0 +1,141 @@
+﻿<section id="power-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>BATTERY CHARGE</h3>
+            <h2 id="power-charge">100.00%</h2>
+        </div>
+
+        <div class="panel">
+            <h3>REMAINING ENERGY</h3>
+            <h2 id="power-energy">500.00 kWh</h2>
+        </div>
+
+        <div class="panel">
+            <h3>TOTAL DEMAND</h3>
+            <h2 id="power-demand">12.00 kW</h2>
+        </div>
+
+        <div class="panel">
+            <h3>ESTIMATED ENDURANCE</h3>
+            <h2 id="power-endurance">41.67 h</h2>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>ELECTRICAL DISTRIBUTION</h3>
+
+            <canvas id="power-display"
+                    width="1000"
+                    height="350"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>BATTERY MANAGEMENT</h3>
+
+            <h2 id="power-soc">100.00%</h2>
+
+            <div class="engineering-load-track">
+                <div id="power-charge-bar"
+                     style="height:100%;width:100%;background:#55c99a">
+                </div>
+            </div>
+
+            <div class="reading">
+                Capacity
+                <span id="power-capacity">500 kWh</span>
+            </div>
+
+            <div class="reading">
+                Energy consumed
+                <span id="power-consumed">0 kWh</span>
+            </div>
+
+            <div class="reading">
+                Condition
+                <span id="power-condition">NORMAL</span>
+            </div>
+
+            <h3>ACTIVE ALARMS</h3>
+
+            <div id="power-alarms">
+                No active alarms
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="lower-grid">
+
+        <div class="panel">
+
+            <h3>LOAD DISTRIBUTION</h3>
+
+            <div class="reading">
+                Propulsion
+                <span id="power-motor">0 kW</span>
+            </div>
+
+            <div class="reading">
+                Life support
+                <span id="power-life">5 kW</span>
+            </div>
+
+            <div class="reading">
+                Electronics
+                <span id="power-electronics">3 kW</span>
+            </div>
+
+            <div class="reading">
+                Auxiliary
+                <span id="power-auxiliary">4 kW</span>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>BATTERY DISCHARGE HISTORY</h3>
+
+            <canvas id="power-chart"
+                    width="1000"
+                    height="200"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>SYSTEM STATUS</h3>
+
+            <div class="reading">
+                Energy monitoring
+                <span>ENABLED</span>
+            </div>
+
+            <div class="reading">
+                Accounting
+                <span>SIMULATION TIME</span>
+            </div>
+
+            <div class="reading">
+                Power source
+                <span>BATTERY</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

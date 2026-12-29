@@ -1,0 +1,210 @@
+
+<section id="sonar-workspace" hidden>
+
+    <div class="page-heading">
+        <div>
+            <h1>Sonar & Acoustic Monitoring</h1>
+            <p>Virtual underwater environmental awareness</p>
+        </div>
+
+        <span id="sonar-status">STANDBY</span>
+    </div>
+
+    <div class="sonar-metrics">
+
+        <div class="sonar-metric">
+            <span>ENVIRONMENT STATUS</span>
+            <strong id="sonar-environment">--</strong>
+        </div>
+
+        <div class="sonar-metric">
+            <span>ACTIVE CONTACTS</span>
+            <strong id="sonar-contact-count">0</strong>
+        </div>
+
+        <div class="sonar-metric">
+            <span>DISPLAY SCALE</span>
+            <strong id="sonar-range-value">250</strong>
+        </div>
+
+        <div class="sonar-metric">
+            <span>SCAN STATUS</span>
+            <strong id="sonar-scan-status">STANDBY</strong>
+        </div>
+
+    </div>
+
+    <div class="sonar-layout">
+
+        <div class="panel sonar-display-panel">
+
+            <div class="sonar-panel-heading">
+                <h2>ENVIRONMENT DISPLAY</h2>
+                <span>360° VIEW</span>
+            </div>
+
+            <div class="sonar-screen">
+
+                <canvas
+                    id="sonar-canvas"
+                    width="700"
+                    height="700">
+                </canvas>
+
+            </div>
+
+            <div class="sonar-legend">
+
+                <span class="sonar-rock">
+                    ● Rock Formation
+                </span>
+
+                <span class="sonar-buoy">
+                    ● Research Buoy
+                </span>
+
+                <span class="sonar-marine">
+                    ● Marine Life
+                </span>
+
+                <span class="sonar-unknown">
+                    ● Unknown Object
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="sonar-sidebar">
+
+            <div class="panel">
+
+                <h2>DISPLAY CONTROLS</h2>
+
+                <div class="sonar-control">
+
+                    <label for="sonar-range">
+                        Display Scale
+                    </label>
+
+                    <select id="sonar-range">
+                        <option value="100">100 units</option>
+                        <option value="250" selected>250 units</option>
+                        <option value="500">500 units</option>
+                        <option value="1000">1000 units</option>
+                    </select>
+
+                </div>
+
+                <div class="sonar-buttons">
+
+                    <button id="sonar-start">
+                        START SCAN
+                    </button>
+
+                    <button id="sonar-stop">
+                        STOP SCAN
+                    </button>
+
+                    <button id="sonar-reset">
+                        RESET ENVIRONMENT
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="panel">
+
+                <h2>SELECTED CONTACT</h2>
+
+                <div class="sonar-reading">
+                    <span>Contact ID</span>
+                    <strong id="sonar-selected-id">--</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>Classification</span>
+                    <strong id="sonar-selected-type">--</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>X Coordinate</span>
+                    <strong id="sonar-selected-x">--</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>Y Coordinate</span>
+                    <strong id="sonar-selected-y">--</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>Depth</span>
+                    <strong id="sonar-selected-depth">--</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>Status</span>
+                    <strong id="sonar-selected-status">--</strong>
+                </div>
+
+            </div>
+
+            <div class="panel">
+
+                <h2>ENVIRONMENT MONITOR</h2>
+
+                <div class="sonar-reading">
+                    <span>Simulation Time</span>
+                    <strong id="sonar-time">0.0 s</strong>
+                </div>
+
+                <div class="sonar-reading">
+                    <span>Data Connection</span>
+                    <strong id="sonar-connection">STANDBY</strong>
+                </div>
+
+                <p id="sonar-message">
+                    Awaiting environment data.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="panel sonar-contact-panel">
+
+        <h2>ENVIRONMENTAL CONTACT REGISTER</h2>
+
+        <div class="sonar-table-wrapper">
+
+            <table class="sonar-table">
+
+                <thead>
+                    <tr>
+                        <th>CONTACT ID</th>
+                        <th>CLASSIFICATION</th>
+                        <th>X</th>
+                        <th>Y</th>
+                        <th>DEPTH</th>
+                        <th>STATUS</th>
+                    </tr>
+                </thead>
+
+                <tbody id="sonar-contact-table">
+                    <tr>
+                        <td colspan="6">
+                            Awaiting contact data.
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>

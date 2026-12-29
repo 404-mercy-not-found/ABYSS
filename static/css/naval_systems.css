@@ -1,0 +1,159 @@
+
+#naval-workspace {
+    color: #e2e8f0;
+}
+
+.naval-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.naval-metric {
+    background: #101c29;
+    border: 1px solid #30485c;
+    border-radius: 10px;
+    padding: 20px;
+    border-top: 3px solid #38bdf8;
+}
+
+.naval-metric span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #94a3b8;
+}
+
+.naval-metric h2 {
+    font-size: 26px;
+    margin: 12px 0 0;
+    color: #4ade80;
+    font-family: monospace;
+}
+
+.naval-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.naval-panel {
+    background: #0e1824;
+    border: 1px solid #30485c;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.naval-panel h2 {
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    color: #7dd3fc;
+    margin-bottom: 10px;
+}
+
+.naval-panel p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.naval-visual {
+    background: #080f18;
+    border: 1px solid #26394a;
+    border-radius: 8px;
+    margin: 20px 0;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.naval-visual svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.naval-reading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #26394a;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.naval-reading strong {
+    color: #4ade80;
+    font-family: monospace;
+}
+
+#naval-workspace button {
+    background: #14283a;
+    border: 1px solid #38617c;
+    color: #bae6fd;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: 0.2s ease;
+}
+
+#naval-workspace button:hover {
+    background: #1e4057;
+    border-color: #38bdf8;
+}
+
+#naval-workspace button:active {
+    transform: scale(0.98);
+}
+
+#naval-workspace button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#naval-reset {
+    color: #fbbf24 !important;
+}
+
+#naval-message {
+    background: #080f18;
+    border-left: 3px solid #38bdf8;
+    padding: 14px;
+    margin-top: 18px;
+    font-family: monospace;
+}
+
+#naval-event-table td {
+    font-size: 12px;
+    padding: 12px;
+}
+
+.naval-preview-active svg {
+    animation: navalPreview 1.8s ease-in-out;
+}
+
+@keyframes navalPreview {
+    0%, 100% {
+        opacity: 1;
+        filter: brightness(1);
+    }
+
+    50% {
+        opacity: 0.7;
+        filter: brightness(1.8);
+    }
+}
+
+@media (max-width: 1100px) {
+    .naval-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .naval-grid,
+    .naval-metrics {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,132 @@
+﻿<section id="ocean-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>WATER TEMPERATURE</h3>
+            <h2 id="ocean-temperature">18.74 C</h2>
+        </div>
+
+        <div class="panel">
+            <h3>WATER DENSITY</h3>
+            <h2 id="ocean-density">1024.48 kg/m3</h2>
+        </div>
+
+        <div class="panel">
+            <h3>HYDROSTATIC PRESSURE</h3>
+            <h2 id="ocean-pressure">6.03 bar</h2>
+        </div>
+
+        <div class="panel">
+            <h3>NATURAL LIGHT</h3>
+            <h2 id="ocean-light">13.53%</h2>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>OCEAN CROSS-SECTION</h3>
+
+            <canvas id="ocean-display"
+                    width="1000"
+                    height="450"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>SCIENTIFIC INSTRUMENTATION</h3>
+
+            <div class="reading">
+                Current depth
+                <span id="ocean-depth">50.00 m</span>
+            </div>
+
+            <div class="reading">
+                Seabed depth
+                <span id="ocean-seabed">800.00 m</span>
+            </div>
+
+            <div class="reading">
+                Vertical clearance
+                <span id="ocean-clearance">750.00 m</span>
+            </div>
+
+            <div class="reading">
+                Salinity
+                <span id="ocean-salinity">35 ppt</span>
+            </div>
+
+            <div class="reading">
+                Pressure
+                <span id="ocean-mpa">0.603 MPa</span>
+            </div>
+
+            <div class="reading">
+                Optical condition
+                <span id="ocean-optical">ILLUMINATED</span>
+            </div>
+
+            <div class="reading">
+                Sensor condition
+                <span id="ocean-condition">ONLINE</span>
+            </div>
+
+            <h3>AVAILABLE NATURAL LIGHT</h3>
+
+            <div class="engineering-load-track">
+                <div id="ocean-light-bar"
+                     style="height:100%;width:13.53%;background:#58c6d8">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="lower-grid">
+
+        <div class="panel">
+
+            <h3>TEMPERATURE PROFILE</h3>
+
+            <canvas id="ocean-temp-profile"
+                    width="500"
+                    height="300"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>PRESSURE PROFILE</h3>
+
+            <canvas id="ocean-pressure-profile"
+                    width="700"
+                    height="300"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>LIGHT ATTENUATION</h3>
+
+            <canvas id="ocean-light-profile"
+                    width="500"
+                    height="300"
+                    style="width:100%">
+            </canvas>
+
+        </div>
+
+    </div>
+
+</section>

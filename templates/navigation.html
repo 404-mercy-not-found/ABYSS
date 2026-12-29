@@ -1,0 +1,179 @@
+﻿<section id="navigation-workspace" hidden>
+
+    <div class="page-heading">
+        <div>
+            <small>UNDERWATER VEHICLE NAVIGATION</small>
+            <h2>Navigation Centre</h2>
+        </div>
+        <span class="nav-indicator">LOCAL COORDINATE SYSTEM</span>
+    </div>
+
+    <section class="metrics">
+
+        <article class="metric">
+            <label>VESSEL HEADING</label>
+            <strong id="nav-heading">000</strong>
+            <small>degrees</small>
+        </article>
+
+        <article class="metric">
+            <label>FORWARD SPEED</label>
+            <strong id="nav-speed">0.00</strong>
+            <small>knots</small>
+        </article>
+
+        <article class="metric">
+            <label>VESSEL PITCH</label>
+            <strong id="nav-pitch">0.00</strong>
+            <small>degrees</small>
+        </article>
+
+        <article class="metric">
+            <label>VESSEL ROLL</label>
+            <strong id="nav-roll">0.00</strong>
+            <small>degrees</small>
+        </article>
+
+    </section>
+
+    <section class="main-grid">
+
+        <article class="panel">
+            <h3>UNDERWATER NAVIGATION PLOT</h3>
+
+            <canvas id="navigation-map"
+                    width="1000" height="550">
+            </canvas>
+
+            <div class="control-buttons">
+                <button id="map-zoom-in">ZOOM +</button>
+                <button id="map-zoom-out">ZOOM -</button>
+                <button id="map-centre">CENTRE VESSEL</button>
+                <button id="map-clear">CLEAR TRAIL</button>
+            </div>
+
+            <div class="panel-footer">
+                Local simulation grid | North oriented
+            </div>
+        </article>
+
+        <article class="panel">
+            <h3>HEADING CONTROL</h3>
+
+            <canvas id="heading-compass"
+                    width="300" height="300">
+            </canvas>
+
+            <div class="reading">
+                <span>Commanded heading</span>
+                <strong id="heading-target">0 degrees</strong>
+            </div>
+
+            <input id="heading-slider"
+                   type="range"
+                   min="0" max="359" value="0">
+
+            <button id="apply-heading" class="primary">
+                APPLY HEADING
+            </button>
+
+            <div class="control-buttons">
+                <button data-heading="0">N</button>
+                <button data-heading="90">E</button>
+                <button data-heading="180">S</button>
+                <button data-heading="270">W</button>
+            </div>
+        </article>
+
+    </section>
+
+    <section class="lower-grid">
+
+        <article class="panel">
+            <h3>PROPULSION CONTROL</h3>
+
+            <div class="ballast-value">
+                <span id="throttle-value">0</span>%
+            </div>
+
+            <input id="throttle-slider"
+                   type="range"
+                   min="-100" max="100" value="0">
+
+            <div class="range-labels">
+                <span>REVERSE</span>
+                <span>STOP</span>
+                <span>FORWARD</span>
+            </div>
+
+            <button id="apply-throttle" class="primary">
+                APPLY THROTTLE
+            </button>
+
+            <div class="control-buttons">
+                <button data-throttle="-30">REVERSE</button>
+                <button data-throttle="0">STOP</button>
+                <button data-throttle="60">CRUISE</button>
+                <button data-throttle="100">FULL</button>
+            </div>
+        </article>
+
+        <article class="panel">
+            <h3>POSITION AND ENVIRONMENT</h3>
+
+            <div class="reading">
+                <span>Easting</span>
+                <strong id="nav-x">0.00 m</strong>
+            </div>
+
+            <div class="reading">
+                <span>Northing</span>
+                <strong id="nav-y">0.00 m</strong>
+            </div>
+
+            <div class="reading">
+                <span>Operating depth</span>
+                <strong id="nav-depth">50.00 m</strong>
+            </div>
+
+            <div class="reading">
+                <span>Seabed depth</span>
+                <strong id="nav-seabed">--</strong>
+            </div>
+
+            <div class="reading">
+                <span>Seabed clearance</span>
+                <strong id="nav-clearance">--</strong>
+            </div>
+
+            <div class="reading">
+                <span>Ocean current</span>
+                <strong id="nav-current">--</strong>
+            </div>
+        </article>
+
+        <article class="panel">
+            <h3>VEHICLE ATTITUDE</h3>
+
+            <canvas id="attitude-display"
+                    width="350" height="240">
+            </canvas>
+
+            <div class="reading">
+                <span>Vertical velocity</span>
+                <strong id="nav-vertical-speed">--</strong>
+            </div>
+
+            <div class="reading">
+                <span>Actual throttle</span>
+                <strong id="nav-actual-throttle">--</strong>
+            </div>
+
+            <p id="nav-command-message">
+                Awaiting operator input
+            </p>
+        </article>
+
+    </section>
+
+</section>

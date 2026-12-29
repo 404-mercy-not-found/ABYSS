@@ -1,0 +1,198 @@
+﻿
+<section id="naval-workspace" hidden>
+
+    <div class="page-heading">
+        <h1>Naval Weapons Systems</h1>
+        <p>Virtual equipment monitoring and diagnostics</p>
+    </div>
+
+    <div class="naval-metrics">
+
+        <div class="naval-metric">
+            <span>SYSTEM STATUS</span>
+            <h2 id="naval-status">STANDBY</h2>
+        </div>
+
+        <div class="naval-metric">
+            <span>SYSTEM HEALTH</span>
+            <h2 id="naval-health">100%</h2>
+        </div>
+
+        <div class="naval-metric">
+            <span>TOTAL INVENTORY</span>
+            <h2 id="naval-inventory">08</h2>
+        </div>
+
+        <div class="naval-metric">
+            <span>SAFETY INTERLOCKS</span>
+            <h2 id="naval-safety">ENABLED</h2>
+        </div>
+
+    </div>
+
+    <div class="naval-grid">
+
+        <div class="panel naval-panel">
+
+            <h2>TORPEDO SYSTEMS</h2>
+            <p>Virtual equipment bank</p>
+
+            <div class="naval-visual">
+
+                <svg viewBox="0 0 400 160">
+
+                    <rect x="20" y="20" width="360"
+                          height="120" rx="10"
+                          fill="#101c29"
+                          stroke="#30485c"/>
+
+                    <path d="M55 65 H310 Q365 80 310 95 H55 Z"
+                          fill="#64748b"
+                          stroke="#94a3b8"/>
+
+                    <rect x="90" y="65" width="12"
+                          height="30" fill="#eab308"/>
+
+                    <text x="200" y="125"
+                          text-anchor="middle"
+                          fill="#94a3b8"
+                          font-size="12">
+                        VIRTUAL EQUIPMENT MODEL
+                    </text>
+
+                </svg>
+
+            </div>
+
+            <div class="naval-reading">
+                <span>Inventory</span>
+                <strong id="naval-torpedo-count">04</strong>
+            </div>
+
+            <div class="naval-reading">
+                <span>Condition</span>
+                <strong id="naval-torpedo-health">100%</strong>
+            </div>
+
+            <div class="naval-reading">
+                <span>Diagnostics</span>
+                <strong id="naval-torpedo-diagnostics">
+                    NOT TESTED
+                </strong>
+            </div>
+
+            <button id="naval-torpedo-preview">
+                Visual Demonstration
+            </button>
+
+        </div>
+
+        <div class="panel naval-panel">
+
+            <h2>MINE SYSTEMS</h2>
+            <p>Virtual equipment inventory</p>
+
+            <div class="naval-visual">
+
+                <svg viewBox="0 0 400 160">
+
+                    <rect x="20" y="20" width="360"
+                          height="120" rx="10"
+                          fill="#101c29"
+                          stroke="#30485c"/>
+
+                    <circle cx="200" cy="75" r="36"
+                            fill="#64748b"
+                            stroke="#94a3b8"/>
+
+                    <circle cx="200" cy="75" r="22"
+                            fill="#334155"/>
+
+                    <circle cx="200" cy="75" r="6"
+                            fill="#eab308"/>
+
+                    <text x="200" y="125"
+                          text-anchor="middle"
+                          fill="#94a3b8"
+                          font-size="12">
+                        VIRTUAL EQUIPMENT MODEL
+                    </text>
+
+                </svg>
+
+            </div>
+
+            <div class="naval-reading">
+                <span>Inventory</span>
+                <strong id="naval-mine-count">04</strong>
+            </div>
+
+            <div class="naval-reading">
+                <span>Condition</span>
+                <strong id="naval-mine-health">100%</strong>
+            </div>
+
+            <div class="naval-reading">
+                <span>Diagnostics</span>
+                <strong id="naval-mine-diagnostics">
+                    NOT TESTED
+                </strong>
+            </div>
+
+            <button id="naval-mine-preview">
+                Visual Demonstration
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="panel naval-panel">
+
+        <h2>SYSTEM CONTROLS</h2>
+
+        <div class="control-buttons">
+
+            <button id="naval-diagnostics">
+                Run Diagnostics
+            </button>
+
+            <button id="naval-reset">
+                Reset Systems
+            </button>
+
+        </div>
+
+        <p id="naval-message">
+            Awaiting operator input.
+        </p>
+
+    </div>
+
+    <div class="panel naval-panel">
+
+        <h2>NAVAL EVENT REGISTER</h2>
+
+        <div class="damage-table-wrapper">
+
+            <table class="damage-table">
+
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>Category</th>
+                        <th>Event</th>
+                    </tr>
+                </thead>
+
+                <tbody id="naval-event-table">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+

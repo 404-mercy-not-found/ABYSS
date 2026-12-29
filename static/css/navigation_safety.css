@@ -1,0 +1,149 @@
+
+.safety-panel {
+    background: #0e1824;
+    border: 1px solid #30485c;
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.safety-panel h2 {
+    color: #7dd3fc;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+}
+
+.safety-panel h3 {
+    color: #94a3b8;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+.safety-panel p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.safety-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.safety-metric {
+    background: #101c29;
+    border: 1px solid #30485c;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.safety-metric span {
+    font-size: 10px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+.safety-metric h3 {
+    font-size: 18px;
+    font-family: monospace;
+    color: #4ade80;
+    margin: 12px 0 0;
+}
+
+.safety-message {
+    background: #080f18;
+    border-left: 4px solid #4ade80;
+    border-radius: 5px;
+    padding: 16px;
+    color: #4ade80;
+    font-family: monospace;
+    margin-bottom: 20px;
+}
+
+.safety-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.safety-controls button {
+    background: #14283a;
+    border: 1px solid #38617c;
+    color: #bae6fd;
+    border-radius: 6px;
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.safety-controls button:hover {
+    background: #1e4057;
+    border-color: #38bdf8;
+}
+
+.safety-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#safety-shallow {
+    color: #fbbf24;
+}
+
+#safety-obstruction,
+#safety-sensor {
+    color: #f87171;
+}
+
+#safety-normal,
+#safety-clear {
+    color: #4ade80;
+}
+
+.safety-normal {
+    color: #4ade80 !important;
+}
+
+.safety-caution {
+    color: #fbbf24 !important;
+}
+
+.safety-danger {
+    color: #f87171 !important;
+}
+
+.safety-message.safety-caution {
+    border-left-color: #fbbf24;
+}
+
+.safety-message.safety-danger {
+    border-left-color: #f87171;
+}
+
+#safety-action-message {
+    background: #080f18;
+    padding: 12px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+
+#safety-event-table td {
+    font-size: 12px;
+    padding: 12px;
+}
+
+@media (max-width: 1100px) {
+    .safety-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .safety-metrics {
+        grid-template-columns: 1fr;
+    }
+}

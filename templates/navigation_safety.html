@@ -1,0 +1,97 @@
+
+<div class="panel safety-panel" id="navigation-safety-panel">
+
+    <h2>NAVIGATION SAFETY SUPERVISOR</h2>
+
+    <p>Environmental safety and protective pause monitoring</p>
+
+    <div class="safety-metrics">
+
+        <div class="safety-metric">
+            <span>SAFETY CONDITION</span>
+            <h3 id="safety-status">NORMAL</h3>
+        </div>
+
+        <div class="safety-metric">
+            <span>PROTECTIVE PAUSE</span>
+            <h3 id="safety-pause">INACTIVE</h3>
+        </div>
+
+        <div class="safety-metric">
+            <span>ACKNOWLEDGEMENT</span>
+            <h3 id="safety-acknowledged">CONFIRMED</h3>
+        </div>
+
+        <div class="safety-metric">
+            <span>OPERATING MODE</span>
+            <h3>SCENARIO TEST</h3>
+        </div>
+
+    </div>
+
+    <div id="safety-message" class="safety-message">
+        Environmental conditions normal
+    </div>
+
+    <h3>ENVIRONMENTAL TEST SCENARIOS</h3>
+
+    <div class="safety-controls">
+
+        <button id="safety-normal">
+            Normal Conditions
+        </button>
+
+        <button id="safety-shallow">
+            Shallow Water
+        </button>
+
+        <button id="safety-obstruction">
+            Environmental Obstruction
+        </button>
+
+        <button id="safety-sensor">
+            Sensor Failure
+        </button>
+
+    </div>
+
+    <h3>OPERATOR CONTROLS</h3>
+
+    <div class="safety-controls">
+
+        <button id="safety-acknowledge">
+            Acknowledge Warning
+        </button>
+
+        <button id="safety-clear">
+            Clear Protective Pause
+        </button>
+
+    </div>
+
+    <p id="safety-action-message">
+        Awaiting operator input.
+    </p>
+
+    <h3>SAFETY EVENT REGISTER</h3>
+
+    <div class="damage-table-wrapper">
+
+        <table class="damage-table">
+
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Condition</th>
+                    <th>Event</th>
+                </tr>
+            </thead>
+
+            <tbody id="safety-event-table">
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

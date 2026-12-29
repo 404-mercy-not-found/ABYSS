@@ -1,0 +1,127 @@
+﻿<section id="propulsion-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>MOTOR SPEED</h3>
+            <div class="reading" id="prop-rpm">--</div>
+            <small>RPM</small>
+        </div>
+
+        <div class="panel">
+            <h3>VESSEL SPEED</h3>
+            <div class="reading" id="prop-speed">--</div>
+            <small>knots</small>
+        </div>
+
+        <div class="panel">
+            <h3>MOTOR TEMPERATURE</h3>
+            <div class="reading" id="prop-temp">--</div>
+            <small>degrees Celsius</small>
+        </div>
+
+        <div class="panel">
+            <h3>POWER DEMAND</h3>
+            <div class="reading" id="prop-power">--</div>
+            <small>kW</small>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>PROPULSION ASSEMBLY</h3>
+
+            <canvas
+                id="propulsion-display"
+                width="1000"
+                height="350"
+                style="width:100%">
+            </canvas>
+
+            <h3>MOTOR LOAD INDEX</h3>
+
+            <div class="reading" id="prop-load">--</div>
+
+            <div class="engineering-load-track">
+                <div id="prop-load-bar"
+                    style="height:100%;width:0%;
+                    background:#58c6d8">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>PROPULSION CONTROL</h3>
+
+            <div class="reading" id="prop-command">
+                0%
+            </div>
+
+            <input
+                type="range"
+                id="prop-slider"
+                min="-100"
+                max="100"
+                value="0"
+                step="1"
+                style="width:100%">
+
+            <button
+                class="primary"
+                id="prop-apply">
+                APPLY THROTTLE
+            </button>
+
+            <div class="control-buttons">
+
+                <button data-prop="-30">REVERSE</button>
+
+                <button data-prop="0">STOP</button>
+
+                <button data-prop="60">CRUISE</button>
+
+                <button data-prop="100">FULL</button>
+
+            </div>
+
+            <h3>EQUIPMENT STATUS</h3>
+
+            <p>Condition:
+                <span id="prop-condition">--</span>
+            </p>
+
+            <p>Direction:
+                <span id="prop-direction">--</span>
+            </p>
+
+            <p>Applied throttle:
+                <span id="prop-actual">--</span>
+            </p>
+
+            <p id="prop-message">
+                Awaiting command
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>PROPULSION POWER HISTORY</h3>
+
+        <canvas
+            id="propulsion-chart"
+            width="1000"
+            height="200"
+            style="width:100%">
+        </canvas>
+
+    </div>
+
+</section>

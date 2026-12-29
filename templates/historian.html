@@ -1,0 +1,287 @@
+
+<section id="historian-workspace" hidden>
+
+    <div class="page-heading">
+        <div>
+            <small>ENGINEERING DATA ACQUISITION</small>
+            <h2>Data Historian</h2>
+        </div>
+
+        <span id="historian-status">
+            CONNECTING
+        </span>
+    </div>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>TOTAL RECORDS</h3>
+            <h2 id="historian-total">0</h2>
+        </div>
+
+        <div class="panel">
+            <h3>SESSION RECORDS</h3>
+            <h2 id="historian-session">0</h2>
+        </div>
+
+        <div class="panel">
+            <h3>SAMPLE INTERVAL</h3>
+            <h2>1.0 s</h2>
+        </div>
+
+        <div class="panel">
+            <h3>DATABASE STORAGE</h3>
+            <h2 id="historian-storage">0 KB</h2>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>HISTORICAL TELEMETRY</h3>
+
+            <canvas
+                id="historian-chart"
+                width="1000"
+                height="400"
+                style="width:100%">
+            </canvas>
+
+            <div class="panel-footer"
+                 id="historian-chart-info">
+                Awaiting historical records
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>TREND CONFIGURATION</h3>
+
+            <p>Telemetry channel</p>
+
+            <select id="historian-channel"
+                    style="width:100%">
+
+                <option value="depth">
+                    Operating Depth
+                </option>
+
+                <option value="pressure">
+                    External Pressure
+                </option>
+
+                <option value="integrity">
+                    Hull Integrity
+                </option>
+
+                <option value="speed">
+                    Vessel Speed
+                </option>
+
+                <option value="battery">
+                    Battery Charge
+                </option>
+
+                <option value="power">
+                    Power Demand
+                </option>
+
+                <option value="oxygen">
+                    Oxygen Concentration
+                </option>
+
+                <option value="temperature">
+                    Ocean Temperature
+                </option>
+
+                <option value="health">
+                    System Health
+                </option>
+
+            </select>
+
+            <p>History window</p>
+
+            <select id="historian-limit"
+                    style="width:100%">
+
+                <option value="60">
+                    Last 60 samples
+                </option>
+
+                <option value="300" selected>
+                    Last 300 samples
+                </option>
+
+                <option value="600">
+                    Last 600 samples
+                </option>
+
+                <option value="1800">
+                    Last 1800 samples
+                </option>
+
+                <option value="3600">
+                    Last 3600 samples
+                </option>
+
+            </select>
+
+            <div class="control-buttons">
+
+                <button id="historian-refresh">
+                    REFRESH DATA
+                </button>
+
+                <button id="historian-export">
+                    EXPORT CSV
+                </button>
+
+            </div>
+
+            <h3>CHANNEL STATISTICS</h3>
+
+            <div class="reading">
+                Minimum
+                <span id="historian-min">--</span>
+            </div>
+
+            <div class="reading">
+                Maximum
+                <span id="historian-max">--</span>
+            </div>
+
+            <div class="reading">
+                Average
+                <span id="historian-average">--</span>
+            </div>
+
+            <div class="reading">
+                Latest
+                <span id="historian-latest">--</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="lower-grid">
+
+        <div class="panel">
+
+            <h3>DATABASE INFORMATION</h3>
+
+            <div class="reading">
+                Storage engine
+                <span>SQLite</span>
+            </div>
+
+            <div class="reading">
+                Database
+                <span id="historian-database">--</span>
+            </div>
+
+            <div class="reading">
+                Timestamp standard
+                <span>UTC</span>
+            </div>
+
+            <div class="reading">
+                Recording mode
+                <span id="historian-mode">--</span>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>SESSION INFORMATION</h3>
+
+            <p>Current session identifier</p>
+
+            <small id="historian-session-id"
+                   style="overflow-wrap:anywhere">
+                --
+            </small>
+
+            <div class="reading">
+                Retrieved records
+                <span id="historian-count">0</span>
+            </div>
+
+            <div class="reading">
+                Last update
+                <span id="historian-updated">--</span>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>ACQUISITION STATUS</h3>
+
+            <div class="reading">
+                Historian service
+                <span id="historian-service">--</span>
+            </div>
+
+            <div class="reading">
+                Automatic refresh
+                <span>ENABLED</span>
+            </div>
+
+            <div class="reading">
+                Refresh interval
+                <span>5 seconds</span>
+            </div>
+
+            <p id="historian-message">
+                Awaiting database connection.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>RECENT TELEMETRY RECORDS</h3>
+
+        <div class="damage-table-wrapper">
+
+            <table class="damage-table">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>TIME (UTC)</th>
+                        <th>SIM TIME</th>
+                        <th>DEPTH</th>
+                        <th>PRESSURE</th>
+                        <th>BATTERY</th>
+                        <th>HEALTH</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="historian-records">
+
+                    <tr>
+                        <td colspan="7">
+                            Awaiting telemetry records.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>

@@ -1,0 +1,91 @@
+﻿<section id="engineering-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>EXTERNAL PRESSURE</h3>
+            <div class="reading" id="eng-external">--</div>
+            <small>bar</small>
+        </div>
+
+        <div class="panel">
+            <h3>INTERNAL PRESSURE</h3>
+            <div class="reading" id="eng-internal">--</div>
+            <small>bar</small>
+        </div>
+
+        <div class="panel">
+            <h3>DIFFERENTIAL PRESSURE</h3>
+            <div class="reading" id="eng-differential">--</div>
+            <small>bar</small>
+        </div>
+
+        <div class="panel">
+            <h3>HULL INTEGRITY</h3>
+            <div class="reading" id="eng-integrity">--</div>
+            <small>percent</small>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>HULL STRUCTURAL MONITOR</h3>
+
+            <canvas
+                id="hull-display"
+                width="1000"
+                height="350"
+                style="width:100%">
+            </canvas>
+
+            <h3>STRUCTURAL LOAD INDEX</h3>
+
+            <div class="reading" id="eng-load">--</div>
+
+            <div class="engineering-load-track">
+                <div id="engineering-load-bar"></div>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>SYSTEM CONDITION</h3>
+
+            <div class="reading" id="eng-condition">
+                --
+            </div>
+
+            <h3>ENGINEERING ALARMS</h3>
+
+            <div id="eng-alarms">
+                Awaiting telemetry
+            </div>
+
+            <h3>MONITORING SYSTEM</h3>
+
+            <p>Pressure monitoring: ACTIVE</p>
+            <p>Structural monitoring: ACTIVE</p>
+            <p>Alarm processing: ACTIVE</p>
+
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>STRUCTURAL LOAD HISTORY</h3>
+
+        <canvas
+            id="engineering-chart"
+            width="1000"
+            height="200"
+            style="width:100%">
+        </canvas>
+
+    </div>
+
+</section>

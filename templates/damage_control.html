@@ -1,0 +1,160 @@
+﻿<section id="damage-workspace" hidden>
+
+    <div class="metrics">
+
+        <div class="panel">
+            <h3>SYSTEM HEALTH INDEX</h3>
+            <h2 id="damage-health">100%</h2>
+        </div>
+
+        <div class="panel">
+            <h3>HEALTHY SYSTEMS</h3>
+            <h2 id="damage-healthy">6 / 6</h2>
+        </div>
+
+        <div class="panel">
+            <h3>ACTIVE ALARMS</h3>
+            <h2 id="damage-active">0</h2>
+        </div>
+
+        <div class="panel">
+            <h3>UNACKNOWLEDGED</h3>
+            <h2 id="damage-unacknowledged">0</h2>
+        </div>
+
+    </div>
+
+    <div class="main-grid">
+
+        <div class="panel">
+
+            <h3>SYSTEM HEALTH OVERVIEW</h3>
+
+            <canvas id="damage-display"
+                    width="1000"
+                    height="350"
+                    style="width:100%">
+            </canvas>
+
+            <div class="reading">
+                Overall condition
+                <span id="damage-condition">NORMAL</span>
+            </div>
+
+            <div class="engineering-load-track">
+                <div id="damage-health-bar"
+                     style="height:100%;width:100%;background:#55c99a">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>FAULT SIMULATION CONTROLS</h3>
+
+            <p>Virtual equipment diagnostics</p>
+
+            <select id="damage-system">
+
+                <option value="propulsion">
+                    Propulsion
+                </option>
+
+                <option value="power">
+                    Power Systems
+                </option>
+
+                <option value="life_support">
+                    Life Support
+                </option>
+
+                <option value="ocean_sensors">
+                    Ocean Sensors
+                </option>
+
+                <option value="communications">
+                    Communications
+                </option>
+
+                <option value="auxiliary">
+                    Auxiliary
+                </option>
+
+            </select>
+
+            <div class="control-buttons">
+
+                <button id="damage-inject">
+                    SIMULATE FAULT
+                </button>
+
+                <button id="damage-recover">
+                    RECOVER SYSTEM
+                </button>
+
+            </div>
+
+            <div class="reading">
+                Selected system
+                <span id="damage-selected-status">
+                    NORMAL
+                </span>
+            </div>
+
+            <div id="damage-message">
+                Diagnostic controls ready.
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>ACTIVE ALARM REGISTER</h3>
+
+        <div id="damage-alarm-list">
+            No active alarms.
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>INCIDENT HISTORY</h3>
+
+        <div class="damage-table-wrapper">
+
+            <table class="damage-table">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>TIME</th>
+                        <th>SYSTEM</th>
+                        <th>EVENT</th>
+                        <th>ACKNOWLEDGED</th>
+                        <th>STATUS</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="damage-history">
+
+                    <tr>
+                        <td colspan="6">
+                            No incidents recorded.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
